@@ -1,0 +1,14 @@
+langgraph
+langchain
+langchain_core
+langchain-community
+langchain-groq
+langchain-openai
+langchain-ollama
+langchain-huggingface
+langchain-tavily
+langchain-chroma
+
+faiss-gpu
+streamlit
+wikipedia
