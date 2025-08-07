@@ -9,6 +9,8 @@ langchain-huggingface
 langchain-tavily
 langchain-chroma
 
-faiss-gpu
+python-dotenv
+pydantic
+faiss-cpu
 streamlit
 wikipedia
